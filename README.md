@@ -1,6 +1,3 @@
-# portafolio-eda-santiago
-Mapping green-space inequity in Santiago, Chile
-
 # Verde Desigual: Green Space Inequality in Santiago, Chile
 
 **Is green space distributed equitably across Santiago's comunas?**  
@@ -16,17 +13,17 @@ statistical modelling, and interactive visualisations.
 
 ## Key Findings
 
-- Spearman correlation between poverty and green space per capita: **ρ = -0.21** (p = 0.14, not significant)
+- Spearman correlation between poverty and green space per capita: **rho = -0.21** (p = 0.14, not significant)
 - The negative direction is consistent with the hypothesis, but the result is not statistically 
-  significant at p < 0.05. The right-skewed distribution of green space per capita — most comunas 
-  cluster below 25 m², with a clear outlier at 68 m² — makes Spearman more appropriate than Pearson here.
+  significant at p < 0.05. The right-skewed distribution of green space per capita, where most comunas 
+  cluster below 25 m² with a clear outlier at 68 m², makes Spearman more appropriate than Pearson here.
 - OLS regression controlling for population density: **R² = 0.40**, poverty coefficient significant 
   at p < 0.001. The OLS detects a significant poverty effect that Spearman misses because controlling 
   for density isolates the poverty signal more clearly.
-- Vitacura has **68 m² of green space per person** — over 45 times more than La Cisterna at 1.4 m²
+- Vitacura has **68 m² of green space per person**, over 45 times more than La Cisterna at 1.4 m²
 - Outliers in both directions weaken the simple correlation: wealthy comunas like Vitacura and 
   Providencia confirm the expected pattern, but peripheral comunas such as Alhué (29.9 m², 
-  poverty 23%) contradict it — likely due to low population relative to available green land.
+  poverty 23%) contradict it, likely due to low population relative to available green land.
 
 ### Limitations
 - Green space is measured as total area per capita, not proximity or accessibility. 
@@ -40,9 +37,9 @@ statistical modelling, and interactive visualisations.
 
 | Dataset | Source |
 |---|---|
-| Comunas boundaries | Censo 2024 — INE |
-| Population | Censo 2024 — INE |
-| Poverty rate | CASEN 2024 — Ministerio de Desarrollo Social |
+| Comunas boundaries | Censo 2024 - INE |
+| Population | Censo 2024 - INE |
+| Poverty rate | CASEN 2024 - Ministerio de Desarrollo Social |
 | Green spaces | OpenStreetMap via osmnx |
 
 ---
@@ -87,5 +84,5 @@ jupyter lab
 
 ## Author
 
-Ruth Sepúlveda — [GitHub](https://github.com/ruthsepulveda)  
-Domain Data Scientist | Urban Planning & Environmental Systems
+Ruth Sepúlveda - [GitHub](https://github.com/ruthsepulveda)  
+Domain Data Scientist | Urban Planning and Environmental Systems
