@@ -1,0 +1,11 @@
+pandas
+numpy
+geopandas
+osmnx
+matplotlib
+seaborn
+plotly
+folium
+scipy
+statsmodels
+jupyterlab
