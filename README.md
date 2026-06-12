@@ -6,8 +6,9 @@ across 51 urban comunas in Chile's Metropolitan Region, using spatial analysis,
 statistical modelling, and interactive visualisations.
 
 > **Note on scope:** The analysis covers 51 of the 52 urban comunas in the RM. 
-> San Pedro (cod. 13505) was excluded because it has no representation in the 
-> Censo 2024 population data or the CASEN 2024 poverty survey at the comunal level.
+> San Pedro (cod. 13505) was excluded because it does not appear in the Censo 2024 urban
+> boundaries dataset as it is the only 100% rural comuna in the RM. The project scope is comunas
+> with urban areas and San Pedro does not meet the criteria.
 
 ---
 
